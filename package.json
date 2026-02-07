@@ -1,7 +1,14 @@
 {
   "name": "web-tiktok-analyzer",
   "version": "0.1.0",
+  "description": "TikTok 视频解析与 MP4 下载助手，基于 yt-dlp 与 Next.js",
   "private": true,
+  "keywords": ["tiktok", "yt-dlp", "next.js", "download", "video"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rikuta/web-tiktok-analyzer.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
